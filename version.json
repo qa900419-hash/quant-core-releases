@@ -1,5 +1,5 @@
 {
   "version": "3.6",
-  "download_url": "https://github.com/你的帳號/你的倉庫/releases/download/v3.6/QUANT-CORE-Demo.exe",
+  "download_url": "https://github.com/qa900419-hash/quant-core-releases/releases/download/3.6v/QUANT-CORE-Demo.exe",
   "changelog": "1. 新增本金報酬率（ROI%）與賺賠狀態顯示\n2. 支援自動檢查更新與自訂更新公告彈窗"
 }
